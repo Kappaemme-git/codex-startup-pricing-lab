@@ -1,0 +1,39 @@
+{
+  "name": "codex-startup-pricing-lab",
+  "version": "0.1.0",
+  "description": "A Codex skill that recommends evidence-backed startup pricing models, plans, prices, and validation experiments.",
+  "license": "MIT",
+  "author": "Francesco Mistero",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kappaemme-git/codex-startup-pricing-lab.git"
+  },
+  "homepage": "https://github.com/Kappaemme-git/codex-startup-pricing-lab#readme",
+  "bugs": {
+    "url": "https://github.com/Kappaemme-git/codex-startup-pricing-lab/issues"
+  },
+  "bin": {
+    "codex-startup-pricing-lab": "scripts/install.js"
+  },
+  "files": [
+    "startup-pricing-lab",
+    "scripts/install.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "codex",
+    "skill",
+    "startup",
+    "saas",
+    "pricing",
+    "monetization",
+    "lifetime-deal",
+    "subscription",
+    "founder",
+    "developer-tools"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

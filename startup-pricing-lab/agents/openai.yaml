@@ -1,0 +1,4 @@
+interface:
+  display_name: "Startup Pricing Lab"
+  short_description: "Build evidence-backed startup pricing plans"
+  default_prompt: "Use $startup-pricing-lab to recommend a pricing model, plans, and test roadmap for my startup."
